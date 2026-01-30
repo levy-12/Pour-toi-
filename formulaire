@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour toi ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(#ffd6e8, #fff);
+        text-align: center;
+        padding: 20px;
+    }
+    h1 { color: #d6336c; }
+    form {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        max-width: 400px;
+        margin: auto;
+    }
+    input, textarea, button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+    }
+    button {
+        background: #ff4d88;
+        color: white;
+        font-size: 16px;
+        border: none;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Un petit formulaire pour toi 💕</h1>
+<p>Réponds avec ton cœur 😌</p>
+
+<form action="https://formspree.io/f/https://formspree.io/projects/2925823187600014637/settings" method="POST">
+    <input type="text" name="prenom" placeholder="Ton prénom 💖" required>
+    <textarea name="souvenir" placeholder="Notre plus beau souvenir 🥰" required></textarea>
+    <textarea name="message" placeholder="Un message pour moi 💌"></textarea>
+    <button type="submit">Envoyer 💘</button>
+</form>
+
+</body>
+</html>
